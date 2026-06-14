@@ -1,3 +1,6 @@
 Các lệnh Git đã dùng:
 - git clone: Tải repository về máy
 - git add & git commit: Lưu thay đổi
+- git log: Xem lịch sử các commit đã tạo
+- git log: Xem lịch sử các commit đã tạo
+- git merge: Gộp các nhánh phụ vào nhánh chính
