@@ -4,4 +4,3 @@ Các lệnh Git đã dùng:
 - git log: Xem lịch sử các commit đã tạo
 - git log: Xem lịch sử các commit đã tạo
 - git merge: Gộp các nhánh phụ vào nhánh chính
-- lệnh lỗi xóa dữ liệu
