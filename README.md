@@ -1,0 +1,1 @@
+# aka-git-safety-foundation
