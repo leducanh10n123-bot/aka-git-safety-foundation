@@ -1,1 +1,1 @@
-# aka-git-safety-foundation
+# aka-git-safety-foundation# Nhật ký học tập Git
